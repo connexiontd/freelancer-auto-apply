@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test - Freelancer Auto Apply</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 15px;
+      padding: 40px;
+      max-width: 800px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      color: #667eea;
+      margin-bottom: 20px;
+    }
+
+    .checklist {
+      margin: 30px 0;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      margin: 10px 0;
+      background: #f9f9f9;
+      border-radius: 8px;
+      border-left: 4px solid #ccc;
+    }
+
+    .check-item.success {
+      border-left-color: #4CAF50;
+      background: #f1f8f4;
+    }
+
+    .check-item.error {
+      border-left-color: #f44336;
+      background: #fef1f0;
+    }
+
+    .check-icon {
+      font-size: 24px;
+      margin-right: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin: 10px 0;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+    }
+
+    .info-box {
+      background: #e3f2fd;
+      border-left: 4px solid #2196F3;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    code {
+      background: #f5f5f5;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+
+    a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🧪 Verificación de Instalación</h1>
+
+    <p>Esta página te ayudará a verificar que la extensión está instalada y configurada correctamente.</p>
+
+    <div class="checklist">
+      <div class="check-item" id="check-extension">
+        <div class="check-icon">⏳</div>
+        <div>
+          <strong>Extensión instalada</strong>
+          <div id="extension-status">Verificando...</div>
+        </div>
+      </div>
+
+      <div class="check-item" id="check-config">
+        <div class="check-icon">⏳</div>
+        <div>
+          <strong>Configuración guardada</strong>
+          <div id="config-status">Verificando...</div>
+        </div>
+      </div>
+
+      <div class="check-item" id="check-api">
+        <div class="check-icon">⏳</div>
+        <div>
+          <strong>API Key de DeepSeek</strong>
+          <div id="api-status">Verificando...</div>
+        </div>
+      </div>
+
+      <div class="check-item" id="check-cv">
+        <div class="check-icon">⏳</div>
+        <div>
+          <strong>CV cargado</strong>
+          <div id="cv-status">Verificando...</div>
+        </div>
+      </div>
+    </div>
+
+    <button onclick="runTests()">🔄 Verificar de nuevo</button>
+    <button onclick="openConfig()">⚙️ Abrir Configuración</button>
+
+    <div class="info-box">
+      <strong>📖 Próximos pasos:</strong><br>
+      1. Si todo está ✅, ve a <a href="https://www.freelancer.com/projects/" target="_blank">Freelancer.com</a><br>
+      2. Encuentra un proyecto que te interese<br>
+      3. Haz clic en el ícono de la extensión<br>
+      4. Presiona "Aplicar Ahora"<br>
+      5. ¡Revisa y envía tu aplicación!
+    </div>
+
+    <div class="info-box" style="background: #fff3cd; border-left-color: #ffc107;">
+      <strong>⚠️ Nota:</strong> Esta es una página de prueba. La extensión funciona en páginas reales de Freelancer.com
+    </div>
+  </div>
+
+  <script>
+    function runTests() {
+      // Reset all items
+      document.querySelectorAll('.check-item').forEach(item => {
+        item.classList.remove('success', 'error');
+        item.querySelector('.check-icon').textContent = '⏳';
+      });
+
+      // Test 1: Extension installed
+      setTimeout(() => {
+        if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.id) {
+          updateCheck('check-extension', 'extension-status', true, 'Extensión detectada ✓');
+
+          // Test 2-4: Check configuration
+          chrome.storage.local.get(['apiKey', 'cvContent', 'hourlyRate'], (result) => {
+            // API Key
+            if (result.apiKey && result.apiKey.length > 0) {
+              updateCheck('check-api', 'api-status', true, `API Key configurada (${result.apiKey.substring(0, 10)}...)`);
+            } else {
+              updateCheck('check-api', 'api-status', false, 'No hay API Key. Configúrala en la extensión.');
+            }
+
+            // CV
+            if (result.cvContent && result.cvContent.length > 50) {
+              updateCheck('check-cv', 'cv-status', true, `CV cargado (${result.cvContent.length} caracteres)`);
+            } else {
+              updateCheck('check-cv', 'cv-status', false, 'No hay CV o es muy corto. Agrega tu CV en la extensión.');
+            }
+
+            // Overall config
+            if (result.apiKey && result.cvContent) {
+              updateCheck('check-config', 'config-status', true, 'Configuración completa ✓');
+            } else {
+              updateCheck('check-config', 'config-status', false, 'Configuración incompleta. Abre la extensión.');
+            }
+          });
+        } else {
+          updateCheck('check-extension', 'extension-status', false, 'Extensión no detectada. Instálala primero.');
+          updateCheck('check-config', 'config-status', false, 'No se puede verificar');
+          updateCheck('check-api', 'api-status', false, 'No se puede verificar');
+          updateCheck('check-cv', 'cv-status', false, 'No se puede verificar');
+        }
+      }, 500);
+    }
+
+    function updateCheck(itemId, statusId, success, message) {
+      const item = document.getElementById(itemId);
+      const status = document.getElementById(statusId);
+
+      if (success) {
+        item.classList.add('success');
+        item.querySelector('.check-icon').textContent = '✅';
+      } else {
+        item.classList.add('error');
+        item.querySelector('.check-icon').textContent = '❌';
+      }
+
+      status.textContent = message;
+    }
+
+    function openConfig() {
+      if (typeof chrome !== 'undefined' && chrome.runtime) {
+        chrome.runtime.sendMessage({ action: 'openPopup' }, (response) => {
+          alert('Haz clic en el ícono de la extensión en la barra de herramientas para configurarla');
+        });
+      } else {
+        alert('Primero instala la extensión en Chrome');
+      }
+    }
+
+    // Run tests on load
+    window.addEventListener('load', () => {
+      setTimeout(runTests, 1000);
+    });
+  </script>
+</body>
+</html>

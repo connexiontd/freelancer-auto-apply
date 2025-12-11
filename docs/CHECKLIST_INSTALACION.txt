@@ -1,0 +1,171 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         ✅ CHECKLIST DE INSTALACIÓN Y CONFIGURACIÓN          ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Usa este checklist para asegurarte de que todo esté listo:
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  FASE 1: INSTALACIÓN DE LA EXTENSIÓN                         │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] 1. Abrí Chrome
+[ ] 2. Fui a chrome://extensions/
+[ ] 3. Activé "Modo de desarrollador" (toggle arriba derecha)
+[ ] 4. Hice clic en "Cargar extensión sin empaquetar"
+[ ] 5. Seleccioné la carpeta "freelancer-auto-apply"
+[ ] 6. Veo el ícono 🚀 en la barra de herramientas
+
+    ✅ Si completaste todos: ¡Extensión instalada!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  FASE 2: CONFIGURACIÓN DE DEEPSEEK                           │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] 1. Fui a https://platform.deepseek.com
+[ ] 2. Creé una cuenta nueva (o inicié sesión)
+[ ] 3. Verifiqué mi email
+[ ] 4. Fui a la sección "API Keys"
+[ ] 5. Hice clic en "Create new key"
+[ ] 6. Copié la API key (empieza con "sk-...")
+[ ] 7. Agregué método de pago (requerido por DeepSeek)
+
+    ✅ Si completaste todos: ¡DeepSeek listo!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  FASE 3: CONFIGURACIÓN DE LA EXTENSIÓN                       │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] 1. Hice clic en el ícono 🚀 de la extensión
+[ ] 2. Pegué mi API Key de DeepSeek
+[ ] 3. Escribí o pegué mi CV completo (mín. 100 palabras)
+[ ] 4. (Opcional) Configuré mi tarifa por hora
+[ ] 5. Hice clic en "Guardar Configuración"
+[ ] 6. Vi el mensaje "✓ Configuración guardada"
+
+    ✅ Si completaste todos: ¡Extensión configurada!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  FASE 4: VERIFICACIÓN                                        │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] 1. Abrí test-extension.html en Chrome
+[ ] 2. Vi "✅ Extensión detectada"
+[ ] 3. Vi "✅ API Key configurada"
+[ ] 4. Vi "✅ CV cargado"
+[ ] 5. Vi "✅ Configuración completa"
+
+    ✅ Si todos están en verde: ¡Todo funciona!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  FASE 5: PRIMERA APLICACIÓN (PRUEBA)                         │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] 1. Fui a https://www.freelancer.com/projects/
+[ ] 2. Busqué un proyecto en mi área de expertise
+[ ] 3. Abrí el proyecto (URL: freelancer.com/projects/...)
+[ ] 4. Vi el indicador "🚀 Auto Apply Ready" (esquina inferior)
+[ ] 5. Hice clic en el ícono de la extensión
+[ ] 6. Hice clic en "✨ Aplicar Ahora"
+[ ] 7. Esperé 5-10 segundos
+[ ] 8. Vi los campos llenados con borde verde
+[ ] 9. Leí y revisé la propuesta generada
+[ ] 10. Personalicé detalles si fue necesario
+[ ] 11. (Opcional) Envié la aplicación
+
+    ✅ Si completaste todos: ¡Primera aplicación exitosa!
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  TROUBLESHOOTING                                              │
+└───────────────────────────────────────────────────────────────┘
+
+❌ Problema: Extensión no aparece en Chrome
+   → Recarga Chrome completamente
+   → Verifica en chrome://extensions/ que esté "Activada"
+   → Reinstala la extensión
+
+❌ Problema: Error "Invalid API Key"
+   → Copia nuevamente la API key (sin espacios)
+   → Verifica que hayas agregado método de pago en DeepSeek
+   → Genera una nueva key en DeepSeek
+
+❌ Problema: "No se pudo leer la información del proyecto"
+   → Asegúrate de estar en una página de proyecto específica
+   → No funciona en la página de búsqueda
+   → Recarga la página del proyecto
+
+❌ Problema: Formulario no se llena
+   → Haz clic manualmente en "Place a Bid" primero
+   → Recarga la página
+   → Presiona F12 y mira la consola por errores
+
+❌ Problema: Propuesta muy genérica
+   → Tu CV debe tener mínimo 100 palabras
+   → Agrega más detalles a tu CV
+   → El proyecto puede tener poca información
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  OPTIMIZACIÓN POST-INSTALACIÓN                               │
+└───────────────────────────────────────────────────────────────┘
+
+[ ] Leí MEJORES_PRACTICAS.md
+[ ] Optimicé mi CV con EJEMPLO_CV.md
+[ ] Revisé EJEMPLOS_PROPUESTAS.md
+[ ] Configuré mi perfil de Freelancer
+[ ] Preparé lista de tipos de proyectos a buscar
+[ ] Establecí meta diaria (5-10 aplicaciones)
+[ ] Configuré notificaciones de Freelancer
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  RECORDATORIOS IMPORTANTES                                    │
+└───────────────────────────────────────────────────────────────┘
+
+⚠️  SIEMPRE revisa las propuestas antes de enviar
+⚠️  La extensión NO envía automáticamente
+⚠️  Personaliza cada propuesta con detalles específicos
+⚠️  Solo aplica a proyectos que realmente puedes hacer
+⚠️  Mantén tu CV actualizado en la extensión
+⚠️  Calidad > Cantidad (5-10 apps/día es ideal)
+⚠️  DeepSeek cobra por uso (~$0.001 por propuesta)
+⚠️  Respeta términos de servicio de Freelancer
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  PRÓXIMOS PASOS                                               │
+└───────────────────────────────────────────────────────────────┘
+
+Ahora que todo está configurado:
+
+1. 📚 Lee la documentación completa (especialmente FAQ.md)
+2. 🎯 Define tu estrategia de aplicación
+3. ⏰ Establece rutina diaria (ver MEJORES_PRACTICAS.md)
+4. 📊 Monitorea tus resultados
+5. 🔄 Ajusta CV y estrategia según resultados
+6. 💪 ¡Empieza a ganar proyectos!
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║            ¡FELICITACIONES! ESTÁS LISTO 🎉                   ║
+║                                                               ║
+║        Ahora ve y consigue esos proyectos freelance          ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+Guarda este checklist para referencia futura.
+Puedes usarlo para ayudar a otros a instalar la extensión.
+
+═══════════════════════════════════════════════════════════════
+Versión: 1.0.0
+Última actualización: Noviembre 2024
+═══════════════════════════════════════════════════════════════

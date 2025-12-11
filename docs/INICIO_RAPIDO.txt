@@ -1,0 +1,94 @@
+═══════════════════════════════════════════════════════════════
+  🚀 FREELANCER AUTO APPLY - INICIO RÁPIDO
+═══════════════════════════════════════════════════════════════
+
+📦 PASO 1: INSTALAR LA EXTENSIÓN
+─────────────────────────────────────────────────────────────
+1. Abre Chrome
+2. Ve a: chrome://extensions/
+3. Activa "Modo de desarrollador" (arriba derecha)
+4. Clic en "Cargar extensión sin empaquetar"
+5. Selecciona esta carpeta: freelancer-auto-apply/
+6. ✅ ¡Extensión instalada!
+
+🔑 PASO 2: OBTENER API KEY DE DEEPSEEK
+─────────────────────────────────────────────────────────────
+1. Ve a: https://platform.deepseek.com
+2. Crea una cuenta (gratis)
+3. Ve a "API Keys"
+4. Crea una nueva key
+5. Copia la key (empieza con "sk-...")
+
+⚙️ PASO 3: CONFIGURAR LA EXTENSIÓN
+─────────────────────────────────────────────────────────────
+1. Haz clic en el ícono 🚀 de la extensión en Chrome
+2. Pega tu API Key de DeepSeek
+3. Pega tu CV completo (o sube archivo .txt)
+4. (Opcional) Pon tu tarifa por hora
+5. Clic en "Guardar Configuración"
+
+🎯 PASO 4: USAR LA EXTENSIÓN
+─────────────────────────────────────────────────────────────
+1. Ve a: https://www.freelancer.com/projects/
+2. Busca un proyecto que te interese
+3. Abre el proyecto
+4. Haz clic en el ícono de la extensión
+5. Clic en "Aplicar Ahora"
+6. Espera 5-10 segundos
+7. Revisa la propuesta generada
+8. ¡Envía tu aplicación!
+
+═══════════════════════════════════════════════════════════════
+
+💡 CONSEJOS RÁPIDOS:
+
+✓ SIEMPRE revisa la propuesta antes de enviar
+✓ Personaliza detalles específicos del proyecto
+✓ Mantén tu CV actualizado en la extensión
+✓ Solo aplica a proyectos que realmente puedes hacer
+✓ Calidad > Cantidad (5-10 aplicaciones diarias)
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTACIÓN COMPLETA:
+
+- README.md                 → Guía completa
+- INSTALACION_RAPIDA.md     → Instalación paso a paso
+- MEJORES_PRACTICAS.md      → Estrategias para ganar proyectos
+- EJEMPLO_CV.md             → Cómo escribir un CV efectivo
+- FAQ.md                    → Preguntas frecuentes
+- test-extension.html       → Verificar instalación
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ NOTAS IMPORTANTES:
+
+• DeepSeek cuesta ~$0.001 por propuesta (muy barato)
+• Tu API key y CV se guardan solo en tu navegador
+• La extensión NO envía automáticamente (tú decides)
+• Revisa las políticas de Freelancer.com
+• Usa la herramienta éticamente
+
+═══════════════════════════════════════════════════════════════
+
+🆘 ¿PROBLEMAS?
+
+1. Abre test-extension.html para verificar instalación
+2. Lee FAQ.md para soluciones comunes
+3. Presiona F12 en Chrome para ver errores
+4. Verifica que tu API key sea correcta
+
+═══════════════════════════════════════════════════════════════
+
+💰 COSTO ESTIMADO POR MES:
+
+Con 10 aplicaciones/día:
+• 300 propuestas/mes
+• Costo: ~$0.30-0.90 USD/mes
+• ¡Menos de $1 dólar al mes!
+
+═══════════════════════════════════════════════════════════════
+
+¡ÉXITO EN TU CARRERA FREELANCE! 🎉
+
+═══════════════════════════════════════════════════════════════

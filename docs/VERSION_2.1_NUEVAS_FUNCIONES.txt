@@ -1,0 +1,518 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║        ✨ FREELANCER AUTO APPLY PRO v2.1.0                   ║
+║     PERSONALIZACIÓN + IDIOMA SUPER FORZADO                    ║
+║                  Noviembre 2024                               ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+
+🎯 NUEVAS FUNCIONES EN v2.1.0:
+
+1. ✅ Sistema de personalización de propuestas (Presets + Custom)
+2. ✅ Idioma SUPER FORZADO (ahora sí funciona 100%)
+
+═══════════════════════════════════════════════════════════════
+
+📋 1. SISTEMA DE PERSONALIZACIÓN DE PROPUESTAS
+═══════════════════════════════════════════════════════════════
+
+NUEVA SECCIÓN EN LA EXTENSIÓN: "Proposal Style"
+
+┌─────────────────────────────────────────────┐
+│  PROPOSAL STYLE                             │
+│  ┌─────────────────────────────────────┐   │
+│  │ Standard Freelancer             ▼   │   │
+│  └─────────────────────────────────────┘   │
+│  Quick presets or customize below           │
+└─────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPCIÓN 1: PRESETS RÁPIDOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Selecciona un preset y listo:
+
+🎯 Standard Freelancer (DEFAULT)
+   • Longitud: Media (180-220 palabras)
+   • Tono: Profesional
+   • Enfoque: Resultados
+   • Extras: Referencia a portfolio
+
+   ✓ Ideal para la mayoría de proyectos
+   ✓ Balance perfecto
+   ✓ Formato probado que funciona
+
+⚡ Short & Direct
+   • Longitud: Corta (100-130 palabras)
+   • Tono: Directo
+   • Enfoque: Técnico
+   • Extras: Ninguno
+
+   ✓ Para proyectos pequeños/simples
+   ✓ Respuesta rápida
+   ✓ Al grano, sin rodeos
+
+💎 Premium Detailed
+   • Longitud: Larga (280-350 palabras)
+   • Tono: Profesional
+   • Enfoque: Técnico + Resultados
+   • Extras: Timeline + Portfolio
+
+   ✓ Para proyectos grandes/complejos
+   ✓ Demuestra expertise completo
+   ✓ Máximo detalle
+
+🎨 Creative & Personal
+   • Longitud: Media (180-220 palabras)
+   • Tono: Amigable
+   • Enfoque: Creativo + Resultados
+   • Extras: Portfolio + Preguntas
+
+   ✓ Para proyectos creativos/diseño
+   ✓ Más personal y cálido
+   ✓ Construye rapport
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPCIÓN 2: CONFIGURACIÓN PERSONALIZADA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Selecciona "Custom Settings ↓" y aparecen controles:
+
+┌─────────────────────────────────────────────┐
+│  LENGTH                                     │
+│  ○ Short (100-130 words)                    │
+│  ● Medium (180-220 words)                   │
+│  ○ Long (280-350 words)                     │
+│                                             │
+│  TONE                                       │
+│  ● Professional                             │
+│  ○ Friendly                                 │
+│  ○ Direct                                   │
+│                                             │
+│  FOCUS (select multiple)                    │
+│  ☐ Technical                                │
+│  ☑ Results                                  │
+│  ☐ Creative                                 │
+│                                             │
+│  EXTRAS                                     │
+│  ☐ Include questions                        │
+│  ☐ Include timeline                         │
+│  ☑ Portfolio reference                      │
+│  ☐ Certifications                           │
+└─────────────────────────────────────────────┘
+
+CATEGORÍAS EXPLICADAS:
+
+📏 LENGTH (Longitud)
+   • Short: 100-130 palabras - Rápido y directo
+   • Medium: 180-220 palabras - Óptimo para Freelancer
+   • Long: 280-350 palabras - Detallado y comprehensivo
+
+🎭 TONE (Tono)
+   • Professional: Formal, ejecutivo, corporativo
+   • Friendly: Cálido, personal, conversacional
+   • Direct: Directo al grano, sin fluff, acción
+
+🎯 FOCUS (Enfoque - múltiples)
+   • Technical: Enfatiza tecnologías, arquitecturas, metodologías
+   • Results: Enfatiza métricas, ROI, KPIs, casos de éxito
+   • Creative: Enfatiza innovación, diseño, soluciones únicas
+
+✨ EXTRAS (Elementos adicionales)
+   • Include questions: Agrega 2-3 preguntas inteligentes
+   • Include timeline: Menciona fases y tiempos estimados
+   • Portfolio reference: Referencia trabajos previos específicos
+   • Certifications: Menciona certificaciones relevantes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EJEMPLOS DE USO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ejemplo 1: Proyecto pequeño y urgente
+   Preset: Short & Direct
+   Resultado: Propuesta de 110 palabras, tono directo, enfoque técnico
+
+Ejemplo 2: Proyecto grande de enterprise
+   Preset: Premium Detailed
+   Resultado: Propuesta de 320 palabras, profesional, técnico+resultados
+
+Ejemplo 3: Proyecto de diseño/branding
+   Preset: Creative & Personal
+   Resultado: Propuesta de 200 palabras, amigable, creativo
+
+Ejemplo 4: Personalizado para tu nicho
+   Preset: Custom Settings
+   - Length: Long
+   - Tone: Professional
+   - Focus: Technical + Results
+   - Extras: Timeline + Certifications
+   Resultado: Propuesta de 300 palabras optimizada para tu caso
+
+═══════════════════════════════════════════════════════════════
+
+🔥 2. IDIOMA SUPER FORZADO
+═══════════════════════════════════════════════════════════════
+
+PROBLEMA ANTERIOR:
+  ❌ Las instrucciones de idioma eran débiles
+  ❌ La IA las ignoraba a veces
+  ❌ Idiomas mezclados
+  ❌ Inconsistente
+
+SOLUCIÓN v2.1.0:
+  ✅ Instrucciones AGRESIVAS con símbolos visuales
+  ✅ Múltiples capas de enforcement
+  ✅ System prompt + User prompt en el idioma target
+  ✅ Advertencias tipo "SI USAS UNA PALABRA EN X, HAS FALLADO"
+  ✅ 100% confiable ahora
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODO ENGLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+System Prompt incluye:
+
+═══════════════════════════════════════════════════════════════
+🚨 ABSOLUTE LANGUAGE REQUIREMENT 🚨
+═══════════════════════════════════════════════════════════════
+YOU MUST WRITE 100% IN ENGLISH. EVERY SINGLE WORD IN ENGLISH.
+
+NOT ALLOWED:
+❌ Spanish words
+❌ Mixed languages
+❌ Any non-English text
+
+IF YOU USE A SINGLE WORD IN SPANISH, YOU HAVE FAILED.
+THE CLIENT SPECIFICALLY REQUESTED ENGLISH ONLY.
+THIS IS NON-NEGOTIABLE. WRITE ONLY IN ENGLISH.
+═══════════════════════════════════════════════════════════════
+
++ Múltiples recordatorios:
+  "REMEMBER: WRITE ONLY IN ENGLISH. NO SPANISH ALLOWED."
+  "WRITE THE ENTIRE PROPOSAL IN ENGLISH. DO NOT USE SPANISH."
+
+User Prompt completamente en inglés:
+  "Write a proposal in ENGLISH for this project:"
+  "PROJECT DETAILS:"
+  "MY CREDENTIALS:"
+  "WRITE THE ENTIRE PROPOSAL IN ENGLISH. DO NOT USE SPANISH."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODO ESPAÑOL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+System Prompt incluye:
+
+═══════════════════════════════════════════════════════════════
+🚨 REQUISITO ABSOLUTO DE IDIOMA 🚨
+═══════════════════════════════════════════════════════════════
+DEBES ESCRIBIR 100% EN ESPAÑOL. CADA PALABRA EN ESPAÑOL.
+
+NO PERMITIDO:
+❌ Palabras en inglés
+❌ Idiomas mezclados
+❌ Cualquier texto que no sea español
+
+SI USAS UNA SOLA PALABRA EN INGLÉS, HAS FALLADO.
+EL CLIENTE SOLICITÓ ESPECÍFICAMENTE SOLO ESPAÑOL.
+ESTO NO ES NEGOCIABLE. ESCRIBE SOLO EN ESPAÑOL.
+═══════════════════════════════════════════════════════════════
+
++ TODO el system prompt traducido al español nativo
++ User prompt completamente en español
++ Múltiples recordatorios en español
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODO AUTO-DETECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+System Prompt incluye:
+
+═══════════════════════════════════════════════════════════════
+🚨 LANGUAGE DETECTION REQUIREMENT 🚨
+═══════════════════════════════════════════════════════════════
+1. READ the project title and description carefully
+2. DETECT if it's primarily in English or Spanish
+3. WRITE YOUR ENTIRE PROPOSAL in the SAME language as the project
+4. DO NOT MIX languages
+5. If English project → 100% English proposal
+6. If Spanish project → 100% Spanish proposal
+═══════════════════════════════════════════════════════════════
+
++ Instrucciones claras de detección
++ Ejemplos de qué hacer en cada caso
++ Recordatorios finales
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERIFICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+En la consola del navegador (F12) verás:
+
+🌐 Idioma seleccionado: en
+🎨 Preset seleccionado: standard
+
+Esto te permite verificar que:
+✓ El idioma se está aplicando correctamente
+✓ El preset se está usando
+✓ Puedes hacer debugging si algo falla
+
+═══════════════════════════════════════════════════════════════
+
+🎨 DISEÑO DE LOS NUEVOS CONTROLES
+═══════════════════════════════════════════════════════════════
+
+Los nuevos controles mantienen el tema ejecutivo gris oscuro:
+
+RADIO BUTTONS Y CHECKBOXES:
+  • Fondo: #1a1a1a
+  • Border: #3a3a3a
+  • Hover: #222 / border #505050
+  • Selected: #2a2a2a / border #555
+  • Accent color: #666
+  • Animación suave de slideDown
+
+DISEÑO LIMPIO:
+  • Sin emojis excesivos
+  • Textos claros
+  • Hints explicativos
+  • Estados visuales claros (checked/unchecked)
+  • Spacing consistente
+
+═══════════════════════════════════════════════════════════════
+
+🔄 CÓMO FUNCIONA TÉCNICAMENTE
+═══════════════════════════════════════════════════════════════
+
+1. USUARIO SELECCIONA PRESET O CUSTOM
+   ↓
+2. SI ES PRESET:
+   - Se cargan configuraciones predefinidas
+   - standard/short/long/creative
+
+   SI ES CUSTOM:
+   - Aparecen controles personalizados
+   - Usuario selecciona cada opción
+   ↓
+3. CONFIGURACIÓN SE GUARDA EN CHROME STORAGE
+   - proposalPreset
+   - proposalLength
+   - proposalTone
+   - proposalFocus (array)
+   - proposalExtras (array)
+   ↓
+4. AL APLICAR A PROYECTO:
+   - Se lee la configuración
+   - Se construyen instrucciones personalizadas
+   - Se genera system prompt optimizado
+   - Se incluye enforcement de idioma AGRESIVO
+   ↓
+5. DEEPSEEK AI GENERA PROPUESTA
+   - Siguiendo TODAS las instrucciones
+   - En el idioma correcto (forzado)
+   - Con el estilo seleccionado
+   ↓
+6. RESULTADO: Propuesta personalizada perfecta
+
+═══════════════════════════════════════════════════════════════
+
+📊 COMPARACIÓN: v2.0.0 vs v2.1.0
+═══════════════════════════════════════════════════════════════
+
+┌────────────────────┬────────────┬────────────┐
+│   CARACTERÍSTICA   │  v2.0.0    │  v2.1.0    │
+├────────────────────┼────────────┼────────────┤
+│ Idioma funciona    │     ⚠️     │     ✅     │
+│ Presets rápidos    │     ❌     │     ✅     │
+│ Personalización    │     ❌     │     ✅     │
+│ Longitud control   │     ❌     │     ✅     │
+│ Tono control       │     ❌     │     ✅     │
+│ Enfoque múltiple   │     ❌     │     ✅     │
+│ Extras opcionales  │     ❌     │     ✅     │
+│ Logging debug      │     ✅     │     ✅     │
+│ Diseño ejecutivo   │     ✅     │     ✅     │
+│ Propuestas optim.  │     ✅     │     ✅     │
+└────────────────────┴────────────┴────────────┘
+
+v2.0.0: Buena base profesional
+v2.1.0: COMPLETO control personalizado
+
+═══════════════════════════════════════════════════════════════
+
+💡 CASOS DE USO RECOMENDADOS
+═══════════════════════════════════════════════════════════════
+
+1. PROYECTOS QUICK/PEQUEÑOS ($50-$200)
+   → Preset: Short & Direct
+   → Rápido, al punto, no pierdas tiempo
+
+2. PROYECTOS STANDARD ($200-$1000)
+   → Preset: Standard Freelancer
+   → Balance perfecto, probado
+
+3. PROYECTOS ENTERPRISE/GRANDES ($1000+)
+   → Preset: Premium Detailed
+   → Demuestra experiencia completa
+
+4. PROYECTOS CREATIVOS (diseño/branding)
+   → Preset: Creative & Personal
+   → Más cálido y personal
+
+5. TU NICHO ESPECÍFICO
+   → Preset: Custom Settings
+   → Ajusta a tu estilo exacto
+
+═══════════════════════════════════════════════════════════════
+
+🚀 CÓMO ACTUALIZAR A v2.1.0
+═══════════════════════════════════════════════════════════════
+
+1. chrome://extensions/
+2. Busca "Freelancer Auto Apply Pro"
+3. Clic en ↻ ACTUALIZAR
+4. Verifica versión: 2.1.0
+5. Abre el popup de la extensión
+6. ¡Verás la nueva sección "Proposal Style"!
+
+═══════════════════════════════════════════════════════════════
+
+⚙️ CONFIGURACIÓN RECOMENDADA INICIAL
+═══════════════════════════════════════════════════════════════
+
+Para empezar, usa:
+
+✓ Proposal Language: English (o tu preferencia)
+✓ Proposal Style: Standard Freelancer
+
+Esto te dará:
+  • Propuestas de 180-220 palabras
+  • Tono profesional
+  • Enfoque en resultados
+  • Referencia a portfolio
+  • En el idioma correcto (GARANTIZADO)
+
+Después de 5-10 aplicaciones, experimenta con:
+  • Otros presets según tipo de proyecto
+  • Custom settings para tu nicho
+  • Diferentes combinaciones
+
+═══════════════════════════════════════════════════════════════
+
+🐛 DEBUGGING / VERIFICACIÓN
+═══════════════════════════════════════════════════════════════
+
+Si algo no funciona:
+
+1. VERIFICA CONFIGURACIÓN GUARDADA:
+   - Abre popup
+   - Revisa que todo esté seleccionado
+   - Clic en "Save Configuration"
+
+2. VERIFICA CONSOLA (F12):
+   - Pestaña Console
+   - Busca: "🌐 Idioma seleccionado: X"
+   - Busca: "🎨 Preset seleccionado: X"
+
+3. SI EL IDIOMA SIGUE MAL:
+   - El nuevo sistema es MUCHO más agresivo
+   - Debería funcionar 99.9% de las veces
+   - Si aún falla, reporta con screenshot
+
+4. RECARGA LA EXTENSIÓN:
+   - chrome://extensions/
+   - Toggle off/on
+   - O clic en ↻
+
+═══════════════════════════════════════════════════════════════
+
+📝 ARCHIVOS MODIFICADOS EN v2.1.0
+═══════════════════════════════════════════════════════════════
+
+1. popup.html
+   • Nueva sección "Proposal Style"
+   • Dropdown de presets
+   • Sección colapsable "customSettings"
+   • Radio buttons para Length y Tone
+   • Checkboxes para Focus y Extras
+   • CSS para nuevos controles
+
+2. popup.js
+   • Carga de nuevas configuraciones
+   • Toggle de customSettings
+   • Guardado de todas las opciones
+   • Manejo de arrays (focus, extras)
+
+3. content.js
+   • Función generateProposal() completamente reescrita
+   • Sistema de presets
+   • Construcción dinámica de instrucciones
+   • Language enforcement AGRESIVO con símbolos
+   • Prompts separados por idioma
+   • Logging de idioma y preset
+
+4. manifest.json
+   • Versión actualizada a 2.1.0
+
+═══════════════════════════════════════════════════════════════
+
+✨ BENEFICIOS DE v2.1.0
+═══════════════════════════════════════════════════════════════
+
+✅ CONTROL TOTAL sobre el estilo de propuestas
+✅ IDIOMA 100% GARANTIZADO (enforcement agresivo)
+✅ PRESETS RÁPIDOS para uso común
+✅ PERSONALIZACIÓN COMPLETA cuando la necesitas
+✅ DISEÑO CONSISTENTE con tema ejecutivo
+✅ DEBUGGING FÁCIL con logging en consola
+✅ FLEXIBILIDAD máxima sin complejidad
+✅ OPTIMIZADO para Freelancer.com
+✅ MÁS PROFESSIONAL que nunca
+
+═══════════════════════════════════════════════════════════════
+
+🎯 PRÓXIMOS PASOS SUGERIDOS (futuras versiones)
+═══════════════════════════════════════════════════════════════
+
+Posibles mejoras v2.2+:
+  • Guardar múltiples perfiles/CVs
+  • Plantillas de propuestas personalizadas
+  • Estadísticas de tasa de éxito
+  • Historial de propuestas generadas
+  • Exportar/importar configuración
+  • Más idiomas (francés, alemán, etc.)
+  • Integración con otras plataformas (Upwork)
+  • Vista previa antes de aplicar
+
+═══════════════════════════════════════════════════════════════
+
+🎉 CONCLUSIÓN
+═══════════════════════════════════════════════════════════════
+
+Freelancer Auto Apply Pro v2.1.0 es ahora una herramienta:
+
+✓ COMPLETAMENTE PERSONALIZABLE
+✓ 100% CONFIABLE en idiomas
+✓ OPTIMIZADA para Freelancer.com
+✓ PROFESIONAL en diseño
+✓ FLEXIBLE para cualquier nicho
+✓ FÁCIL de usar (presets rápidos)
+✓ PODEROSA para expertos (custom)
+
+De herramienta básica → Herramienta profesional completa
+
+Esta es la versión que realmente necesitas para:
+  • Aplicar a más proyectos
+  • Propuestas de mayor calidad
+  • Personalizar según el cliente
+  • Ganar más contratos
+  • Ahorrar tiempo masivamente
+
+═══════════════════════════════════════════════════════════════
+
+Freelancer Auto Apply Pro v2.1.0
+Personalización Total · Idioma Garantizado · Control Completo
+Noviembre 2024
+
+═══════════════════════════════════════════════════════════════

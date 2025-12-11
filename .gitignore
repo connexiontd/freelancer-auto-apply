@@ -1,0 +1,25 @@
+# Chrome Extension
+*.pem
+*.crx
+*.zip
+
+# Development
+node_modules/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Backups
+*_backup_*/

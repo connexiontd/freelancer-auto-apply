@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenido a Freelancer Auto Apply</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 20px;
+      padding: 50px;
+      max-width: 800px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #667eea;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .emoji {
+      font-size: 60px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      margin: 30px 0;
+    }
+
+    .feature {
+      display: flex;
+      align-items: start;
+      margin: 15px 0;
+      padding: 15px;
+      background: #f9f9ff;
+      border-radius: 10px;
+    }
+
+    .feature-icon {
+      font-size: 30px;
+      margin-right: 15px;
+    }
+
+    .feature-text {
+      flex: 1;
+    }
+
+    .feature-title {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .steps {
+      background: #f0f0f0;
+      padding: 30px;
+      border-radius: 15px;
+      margin: 30px 0;
+    }
+
+    .steps h2 {
+      color: #667eea;
+      margin-bottom: 20px;
+    }
+
+    .step {
+      display: flex;
+      align-items: start;
+      margin: 15px 0;
+    }
+
+    .step-number {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+
+    .cta-button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: transform 0.3s;
+      margin-top: 30px;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+    }
+
+    .note {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 15px;
+      margin-top: 30px;
+      border-radius: 5px;
+    }
+
+    .note strong {
+      color: #856404;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="emoji">🚀</div>
+    <h1>¡Bienvenido a Freelancer Auto Apply!</h1>
+
+    <p>
+      Gracias por instalar nuestra extensión. Esta herramienta te ayudará a aplicar a proyectos
+      en Freelancer.com de manera más eficiente usando la inteligencia artificial de DeepSeek.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🤖</div>
+        <div class="feature-text">
+          <div class="feature-title">IA Powered</div>
+          <div class="feature-desc">Usa DeepSeek AI para generar propuestas personalizadas basadas en tu CV y los detalles del proyecto</div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-text">
+          <div class="feature-title">Auto-completado</div>
+          <div class="feature-desc">Llena automáticamente todos los campos del formulario de aplicación</div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <div class="feature-text">
+          <div class="feature-title">Personalizado</div>
+          <div class="feature-desc">Cada propuesta se adapta específicamente al proyecto y tus habilidades</div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-text">
+          <div class="feature-title">Privado y Seguro</div>
+          <div class="feature-desc">Tu API key y CV se guardan localmente en tu navegador</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h2>📋 Cómo empezar:</h2>
+
+      <div class="step">
+        <div class="step-number">1</div>
+        <div>
+          <strong>Obtén tu API Key de DeepSeek:</strong> Visita
+          <a href="https://platform.deepseek.com" target="_blank">platform.deepseek.com</a>
+          y crea una cuenta para obtener tu API key
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <div>
+          <strong>Configura la extensión:</strong> Haz clic en el ícono de la extensión
+          e ingresa tu API key y tu CV
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <div>
+          <strong>Navega a Freelancer.com:</strong> Busca proyectos que te interesen en
+          <a href="https://www.freelancer.com/projects/" target="_blank">Freelancer.com</a>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">4</div>
+        <div>
+          <strong>Aplica con un clic:</strong> Cuando encuentres un proyecto, haz clic
+          en la extensión y presiona "Aplicar Ahora"
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">5</div>
+        <div>
+          <strong>Revisa y envía:</strong> La extensión llenará el formulario.
+          Revisa la propuesta y envía tu aplicación
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>⚠️ Nota importante:</strong> Esta extensión es una herramienta de asistencia.
+      Siempre revisa las propuestas generadas antes de enviarlas para asegurarte de que
+      sean apropiadas y precisas para cada proyecto.
+    </div>
+
+    <a href="https://www.freelancer.com/projects/" target="_blank" class="cta-button">
+      🎯 Ir a Freelancer.com
+    </a>
+  </div>
+</body>
+</html>

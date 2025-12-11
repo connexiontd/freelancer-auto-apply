@@ -1,0 +1,497 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║          🎨 NUEVO DISEÑO VISUAL - v2.1.0                     ║
+║        Descripción Completa del Popup                         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+POPUP COMPLETO - Vista Completa
+═══════════════════════════════════════════════════════════════
+
+┌───────────────────────────────────────────────────────────┐
+│  [Fondo #1a1a1a - Gris muy oscuro]                         │
+│                                                             │
+│  ┌─────────────────────────────────────────────────────┐   │
+│  │ [Container #2a2a2a - Gris oscuro]                   │   │
+│  │                                                     │   │
+│  │                     ⚡                              │   │
+│  │        FREELANCER AUTO APPLY                       │   │
+│  │  ───────────────────────────────────────────       │   │
+│  │                                                     │   │
+│  │  API AUTHENTICATION                                │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │ sk-xxxxxxxxxx                             │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │  DeepSeek API key · platform.deepseek.com          │   │
+│  │                                                     │   │
+│  │  PROFESSIONAL PROFILE                              │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │                                           │     │   │
+│  │  │ Paste your CV or professional...          │     │   │
+│  │  │                                           │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │  Upload file (optional):                           │   │
+│  │  ┌ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┐     │   │
+│  │  │ SELECT CV FILE (.txt, .pdf, .doc)        │     │   │
+│  │  └ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┘     │   │
+│  │                                                     │   │
+│  │  HOURLY RATE (USD)                                 │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │ 25                                        │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │                                                     │   │
+│  │  PROPOSAL LANGUAGE                                 │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │ English                               ▼   │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │  Default language for AI-generated proposals       │   │
+│  │                                                     │   │
+│  │  PROPOSAL STYLE                        [NUEVO]     │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │ Standard Freelancer               ▼   │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │  Quick presets or customize below                  │   │
+│  │                                                     │   │
+│  │  ────────────────────────────────────────────      │   │
+│  │                                                     │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │         SAVE CONFIGURATION                │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │                                                     │   │
+│  │  ┌───────────────────────────────────────────┐     │   │
+│  │  │            APPLY NOW                      │     │   │
+│  │  └───────────────────────────────────────────┘     │   │
+│  │                                                     │   │
+│  └─────────────────────────────────────────────────────┘   │
+│                                                             │
+└───────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+PROPOSAL STYLE - Dropdown Expandido
+═══════════════════════════════════════════════════════════════
+
+Cuando haces clic en el dropdown "Proposal Style":
+
+┌───────────────────────────────────────────┐
+│ Standard Freelancer               ▼   │ ← Seleccionado
+│ Short & Direct                         │
+│ Premium Detailed                       │
+│ Creative & Personal                    │
+│ Custom Settings ↓                      │
+└───────────────────────────────────────────┘
+
+Opciones:
+  • Standard Freelancer (default - fondo #2a2a2a)
+  • Short & Direct
+  • Premium Detailed
+  • Creative & Personal
+  • Custom Settings ↓ (muestra opciones abajo)
+
+═══════════════════════════════════════════════════════════════
+CUSTOM SETTINGS - Vista Expandida
+═══════════════════════════════════════════════════════════════
+
+Cuando seleccionas "Custom Settings ↓", aparece:
+
+│  PROPOSAL STYLE                                │
+│  ┌───────────────────────────────────────┐     │
+│  │ Custom Settings ↓                 ▼   │     │
+│  └───────────────────────────────────────┘     │
+│  Quick presets or customize below              │
+│                                                 │
+│  ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓     │
+│  ┃  CUSTOM SETTINGS (Apareció)          ┃     │
+│  ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛     │
+│                                                 │
+│  LENGTH                                        │
+│  ┌───────────────────────────────────────┐     │
+│  │ ○ Short (100-130 words)              │     │
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ● Medium (180-220 words)             │  ← Seleccionado
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ○ Long (280-350 words)               │     │
+│  └───────────────────────────────────────┘     │
+│                                                 │
+│  TONE                                          │
+│  ┌───────────────────────────────────────┐     │
+│  │ ● Professional                        │  ← Seleccionado
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ○ Friendly                            │     │
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ○ Direct                              │     │
+│  └───────────────────────────────────────┘     │
+│                                                 │
+│  FOCUS (select multiple)                       │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☐ Technical                           │     │
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☑ Results                             │  ← Checked
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☐ Creative                            │     │
+│  └───────────────────────────────────────┘     │
+│                                                 │
+│  EXTRAS                                        │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☐ Include questions                   │     │
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☐ Include timeline                    │     │
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☑ Portfolio reference                 │  ← Checked
+│  └───────────────────────────────────────┘     │
+│  ┌───────────────────────────────────────┐     │
+│  │ ☐ Certifications                      │     │
+│  └───────────────────────────────────────┘     │
+
+═══════════════════════════════════════════════════════════════
+COLORES Y ESTILOS DETALLADOS
+═══════════════════════════════════════════════════════════════
+
+FONDO GENERAL:
+  • Body: #1a1a1a (gris muy oscuro)
+
+CONTAINER:
+  • Background: #2a2a2a (gris oscuro)
+  • Padding: 32px 28px
+  • Shadow: 0 20px 60px rgba(0,0,0,0.5)
+
+LOGO:
+  • ⚡ Tamaño: 32px
+  • Color: Blanco con opacity 0.9
+  • Centered
+
+TÍTULO:
+  • "FREELANCER AUTO APPLY"
+  • Color: #f5f5f5 (blanco hueso)
+  • Font: 22px, weight 300
+  • Letter-spacing: 1.5px
+  • UPPERCASE
+  • Border-bottom: 1px solid #3a3a3a
+
+SECTION TITLES:
+  • "API AUTHENTICATION", etc.
+  • Color: #a0a0a0 (gris claro)
+  • Font: 11px, weight 600
+  • UPPERCASE
+  • Letter-spacing: 1.2px
+
+INPUTS/TEXTAREAS/SELECTS:
+  • Background: #1a1a1a
+  • Border: 1px solid #3a3a3a
+  • Color: #e8e8e8 (blanco grisáceo)
+  • Font: SF Mono / Consolas (monospace)
+  • Padding: 12px 14px
+  • Border-radius: 4px
+
+  FOCUS:
+  • Background: #222
+  • Border: #505050
+  • Box-shadow: 0 0 0 3px rgba(80,80,80,0.1)
+
+  PLACEHOLDER:
+  • Color: #555
+  • Font-style: italic
+
+HINTS:
+  • Color: #666
+  • Font: 10px, italic
+  • Letter-spacing: 0.3px
+
+RADIO/CHECKBOX OPTIONS:
+  • Background: #1a1a1a
+  • Border: 1px solid #3a3a3a
+  • Padding: 10px 12px
+  • Border-radius: 4px
+
+  HOVER:
+  • Background: #222
+  • Border: #505050
+
+  CHECKED:
+  • Background: #2a2a2a
+  • Border: #555
+  • Text color: #e8e8e8
+  • Text weight: 500
+
+  RADIO/CHECKBOX INPUT:
+  • Width/Height: 16px
+  • Accent-color: #666
+  • Margin-right: 10px
+
+DIVIDER:
+  • Height: 1px
+  • Background: #3a3a3a
+  • Margin: 24px 0
+
+BUTTONS:
+  • Background: linear-gradient(135deg, #3a3a3a, #2a2a2a)
+  • Color: #f5f5f5
+  • Border: 1px solid #4a4a4a
+  • Padding: 14px
+  • Border-radius: 4px
+  • Font: 12px, weight 600
+  • UPPERCASE
+  • Letter-spacing: 1.5px
+
+  HOVER:
+  • Background: linear-gradient(135deg, #4a4a4a, #3a3a3a)
+  • Border: #5a5a5a
+  • Transform: translateY(-1px)
+  • Shadow: 0 4px 12px rgba(0,0,0,0.4)
+
+  ACTIVE:
+  • Transform: translateY(0)
+  • Shadow: 0 2px 6px rgba(0,0,0,0.3)
+
+APPLY NOW BUTTON:
+  • Mismo estilo pero separado
+  • Margin-top: 20px
+
+STATUS MESSAGES:
+  • Success: rgba(76,175,80,0.1) bg, #81c784 text
+  • Error: rgba(244,67,54,0.1) bg, #e57373 text
+  • Info: rgba(33,150,243,0.1) bg, #64b5f6 text
+  • Border: 1px solid (color matching)
+  • Padding: 12px 14px
+  • Font: 11px, weight 500
+
+═══════════════════════════════════════════════════════════════
+ANIMACIONES
+═══════════════════════════════════════════════════════════════
+
+CUSTOM SETTINGS SLIDE DOWN:
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  Duration: 0.3s ease
+
+TRANSITIONS:
+  • All inputs: all 0.3s ease
+  • Buttons: all 0.3s ease
+  • Radio/Checkbox: all 0.3s ease
+
+═══════════════════════════════════════════════════════════════
+DIMENSIONES
+═══════════════════════════════════════════════════════════════
+
+Popup Width: 440px (expandido desde 400px)
+Container Padding: 32px 28px
+Section Margin-bottom: 24px
+Input Height: ~40px (con padding)
+Button Height: ~42px (con padding)
+Section Title Height: ~15px
+Hint Height: ~12px
+
+═══════════════════════════════════════════════════════════════
+ESTADOS INTERACTIVOS
+═══════════════════════════════════════════════════════════════
+
+PRESET DROPDOWN:
+  Normal → Fondo #1a1a1a, border #3a3a3a
+  Hover → Fondo #222
+  Focus → Fondo #222, border #505050, shadow
+  Open → Lista de opciones fondo #1a1a1a
+
+CUSTOM SETTINGS:
+  Hidden → display: none
+  Visible → display: block, animación slideDown
+
+RADIO BUTTONS:
+  Unchecked → ○ círculo vacío, fondo #1a1a1a
+  Checked → ● círculo lleno, fondo #2a2a2a, border #555
+  Hover → fondo #222
+
+CHECKBOXES:
+  Unchecked → ☐ cuadro vacío, fondo #1a1a1a
+  Checked → ☑ cuadro con check, fondo #2a2a2a, border #555
+  Hover → fondo #222
+
+═══════════════════════════════════════════════════════════════
+TIPOGRAFÍA
+═══════════════════════════════════════════════════════════════
+
+FAMILIA DE FUENTES:
+
+Headings/Buttons:
+  'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont
+
+Inputs/Textareas:
+  'SF Mono', 'Consolas', 'Monaco', monospace
+
+Body/Hints:
+  'Segoe UI', sans-serif
+
+TAMAÑOS:
+
+Logo: 32px
+H1 (título principal): 22px
+Section titles: 11px
+Input/Select text: 13px
+Button text: 12px
+Hints: 10px
+Radio/Checkbox labels: 12px
+Status messages: 11px
+
+PESOS:
+
+H1: 300 (light)
+Section titles: 600 (semi-bold)
+Buttons: 600 (semi-bold)
+Normal text: 400 (regular)
+Selected options: 500 (medium)
+
+LETTER-SPACING:
+
+H1: 1.5px
+Section titles: 1.2px
+Buttons: 1.5px
+Normal: 0.3px
+Hints: 0.3px
+Radio/Checkbox labels: 0.3px
+
+═══════════════════════════════════════════════════════════════
+ICONOGRAFÍA
+═══════════════════════════════════════════════════════════════
+
+Logo: ⚡ (único emoji visible)
+
+Select Arrow: SVG custom
+  • Color: #888
+  • Size: 16px
+  • Position: right 10px center
+
+Radio Buttons: Native con accent-color #666
+Checkboxes: Native con accent-color #666
+
+Status Icons:
+  • ✓ para success
+  • ✗ para error
+  • (sin icono para info)
+
+═══════════════════════════════════════════════════════════════
+RESPONSIVE
+═══════════════════════════════════════════════════════════════
+
+Popup tiene ancho fijo: 440px
+No es responsive (es un popup de extensión)
+Altura: Auto (scroll interno si es necesario)
+
+Con Custom Settings abierto:
+  Altura aproximada: ~800-900px
+  Scroll automático en el popup
+
+═══════════════════════════════════════════════════════════════
+ACCESIBILIDAD
+═══════════════════════════════════════════════════════════════
+
+• Contraste alto (gris oscuro vs blanco grisáceo)
+• Focus states claros
+• Labels asociados a inputs
+• Placeholder descriptivos
+• Hints explicativos
+• Botones con tamaño mínimo 42px
+• Radio/Checkbox 16px (tamaño táctil aceptable)
+• Text size mínimo 10px (hints)
+
+═══════════════════════════════════════════════════════════════
+DIFERENCIAS vs v2.0.0
+═══════════════════════════════════════════════════════════════
+
+AGREGADO en v2.1.0:
+
++ Nueva sección "PROPOSAL STYLE"
++ Dropdown de presets (5 opciones)
++ Sección colapsable "customSettings"
++ 3 radio buttons para Length
++ 3 radio buttons para Tone
++ 3 checkboxes para Focus
++ 4 checkboxes para Extras
++ CSS para radio/checkbox styling
++ Animación slideDown
++ Hint: "Quick presets or customize below"
++ Hint: "select multiple" en Focus
++ Nuevos márgenes/padding para acomodar
+
+MANTENIDO de v2.0.0:
+
+✓ Paleta de colores ejecutiva
+✓ Tipografía elegante
+✓ Logo minimalista ⚡
+✓ Diseño limpio
+✓ Todas las secciones existentes
+✓ Divider elegante
+✓ Botones con gradiente sutil
+✓ Status messages con alpha
+
+═══════════════════════════════════════════════════════════════
+FLUJO VISUAL
+═══════════════════════════════════════════════════════════════
+
+1. Usuario abre popup
+   ↓
+   Ve logo ⚡ y título elegante
+
+2. Scroll hacia abajo
+   ↓
+   Ve todas las secciones en orden
+
+3. Llega a "PROPOSAL STYLE"
+   ↓
+   Ve dropdown con "Standard Freelancer"
+
+4. Si hace clic en dropdown
+   ↓
+   Ve 5 opciones
+
+5. Si selecciona "Custom Settings ↓"
+   ↓
+   Animación slideDown
+   ↓
+   Aparecen controles personalizados
+
+6. Selecciona opciones
+   ↓
+   Ve feedback visual (checked/unchecked)
+
+7. Scroll hasta abajo
+   ↓
+   Ve botones "SAVE CONFIGURATION" y "APPLY NOW"
+
+8. Hace clic en Save
+   ↓
+   Ve mensaje "✓ Configuration saved successfully"
+
+═══════════════════════════════════════════════════════════════
+
+RESUMEN:
+
+El nuevo diseño mantiene la estética ejecutiva gris oscuro de v2.0.0
+pero agrega controles de personalización elegantes y funcionales.
+
+Todo integrado perfectamente con el tema existente.
+Animaciones suaves, estados claros, jerarquía visual coherente.
+
+Diseño profesional, imponente, y 100% funcional.
+
+═══════════════════════════════════════════════════════════════
+
+Freelancer Auto Apply Pro v2.1.0
+Diseño Ejecutivo · Personalización Elegante
+Noviembre 2024
+
+═══════════════════════════════════════════════════════════════

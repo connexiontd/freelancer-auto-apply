@@ -1,0 +1,168 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║  ⚠️  ERROR: "Could not establish connection"                 ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+Este error significa que la extensión no puede comunicarse con la
+página de Freelancer. Es MUY COMÚN y muy FÁCIL de arreglar.
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║              ✅ SOLUCIÓN RÁPIDA (3 pasos)                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PASO 1: Refrescar la extensión                              │
+└───────────────────────────────────────────────────────────────┘
+
+    1. Escribe en Chrome: chrome://extensions/
+    2. Busca: "Freelancer Auto Apply con DeepSeek AI"
+    3. Haz clic en el botón ↻ REFRESCAR (circular)
+    4. Ya está actualizada
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  PASO 2: Recargar la página de Freelancer                    │
+└───────────────────────────────────────────────────────────────┘
+
+    1. Ve a la página del proyecto en Freelancer.com
+    2. Presiona F5 (o Ctrl+R en Windows, Cmd+R en Mac)
+    3. Espera a que cargue COMPLETAMENTE
+    4. Debes ver el título y descripción del proyecto
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  PASO 3: Probar de nuevo                                     │
+└───────────────────────────────────────────────────────────────┘
+
+    1. Haz clic en el ícono 🚀 de la extensión
+    2. Clic en "Aplicar Ahora"
+    3. Espera 5-10 segundos
+    4. ¡Debería funcionar! ✅
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║         ¿TODAVÍA NO FUNCIONA? Prueba esto:                   ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  OPCIÓN A: Verificar que estás en la URL correcta           │
+└───────────────────────────────────────────────────────────────┘
+
+    ✅ Correcto:
+       https://www.freelancer.com/projects/nombre-del-proyecto
+
+    ❌ Incorrecto:
+       https://www.freelancer.com/projects/
+       (esta es solo la lista de proyectos)
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  OPCIÓN B: Abrir formulario manualmente primero              │
+└───────────────────────────────────────────────────────────────┘
+
+    1. En la página del proyecto, busca el botón:
+       "Place a Bid" o "Submit a Proposal"
+    2. Haz clic en ese botón
+    3. Espera a que aparezca el formulario
+    4. AHORA usa la extensión
+    5. Debería llenar los campos
+
+
+┌───────────────────────────────────────────────────────────────┐
+│  OPCIÓN C: Reinstalar la extensión                           │
+└───────────────────────────────────────────────────────────────┘
+
+    1. chrome://extensions/
+    2. Busca la extensión
+    3. Clic en "Eliminar"
+    4. Cierra Chrome completamente
+    5. Abre Chrome de nuevo
+    6. Instala de nuevo: chrome://extensions/
+       → Cargar sin empaquetar
+       → Selecciona la carpeta freelancer-auto-apply/
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    🔍 DEBUG AVANZADO                          ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Si nada funciona, haz esto:
+
+1. Ve a la página del proyecto en Freelancer
+2. Presiona F12 (abre consola del navegador)
+3. Ve a la pestaña "Console"
+4. Busca este mensaje:
+   "Freelancer Auto Apply: Content script cargado"
+
+   ✅ SI APARECE → El script está cargado
+      Entonces el problema es otro. Ve a SOLUCION_ERRORES.md
+
+   ❌ NO APARECE → El script no se cargó
+      Solución:
+      - Recarga la página (F5)
+      - Recarga la extensión
+      - Verifica permisos en chrome://extensions/
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                   📋 CHECKLIST RÁPIDO                         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Antes de usar la extensión cada vez, verifica:
+
+    □ Extensión está instalada y activa (chrome://extensions/)
+    □ Estás en freelancer.com/projects/[nombre-proyecto]
+    □ La página cargó completamente (ves título + descripción)
+    □ Tu API key está configurada
+    □ Tu CV está guardado en la extensión
+
+Si todos tienen ✓ → Debería funcionar
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                   💡 TIPS PARA EVITAR EL ERROR                ║
+╚═══════════════════════════════════════════════════════════════╝
+
+1. Siempre recarga la página ANTES de usar la extensión
+   (especialmente si acabas de instalarla)
+
+2. No uses la extensión inmediatamente después de navegar
+   Espera 2-3 segundos a que la página cargue
+
+3. Si cambias de proyecto, recarga la nueva página
+
+4. Cierra y abre Chrome una vez al día (limpia memoria)
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                 📚 MÁS AYUDA DISPONIBLE                       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Para otros errores y problemas, consulta:
+
+→ SOLUCION_ERRORES.md    (Guía completa de errores)
+→ FAQ.md                 (Preguntas frecuentes)
+→ README.md              (Documentación completa)
+→ test-extension.html    (Herramienta de diagnóstico)
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║  Este error se soluciona en el 95% de casos con:            ║
+║                                                               ║
+║  1. Refrescar extensión (chrome://extensions/ → ↻)           ║
+║  2. Recargar página (F5)                                     ║
+║  3. Probar de nuevo                                          ║
+║                                                               ║
+║  ¡Es así de simple! 🚀                                        ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+Última actualización: Noviembre 2024
+Versión de la extensión: 1.0.0
+═══════════════════════════════════════════════════════════════

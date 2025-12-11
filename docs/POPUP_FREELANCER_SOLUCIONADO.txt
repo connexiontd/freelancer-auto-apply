@@ -1,0 +1,170 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║        ✅ POPUP DE IA DE FREELANCER - SOLUCIONADO            ║
+║                   Versión 1.0.3                              ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+PROBLEMA DETECTADO:
+  Freelancer muestra un popup que dice:
+  "Write your bid with AI - Save time writing your bid..."
+  
+  Este popup bloqueaba el formulario y causaba error:
+  ❌ "Cannot read properties of null (reading 'name')"
+
+═══════════════════════════════════════════════════════════════
+
+✅ SOLUCIÓN IMPLEMENTADA:
+
+1. Cierre Automático del Popup
+   • Detecta el popup cuando aparece
+   • Lo cierra automáticamente
+   • Múltiples estrategias de cierre
+
+2. Error de Null Corregido
+   • Mejor validación de campos
+   • Verifica que existan antes de acceder
+   • Manejo robusto de null/undefined
+
+3. Estrategias de Cierre:
+   a) Buscar botón de cerrar (X)
+   b) Buscar por texto ("close", "skip", etc.)
+   c) Hacer clic en overlay/backdrop
+   d) Presionar tecla ESC
+
+═══════════════════════════════════════════════════════════════
+
+🔄 CÓMO ACTUALIZAR:
+
+1. chrome://extensions/
+2. Busca "Freelancer Auto Apply con DeepSeek AI"
+3. Clic en botón ↻ REFRESCAR
+4. ¡Listo! Ahora v1.0.3
+
+═══════════════════════════════════════════════════════════════
+
+📊 QUÉ CAMBIA:
+
+ANTES (v1.0.2):
+  ❌ Popup bloqueaba el formulario
+  ❌ Error al intentar llenar campos
+  ❌ Tenías que cerrar manualmente
+
+AHORA (v1.0.3):
+  ✅ Popup se cierra automáticamente
+  ✅ Sin errores de null
+  ✅ Formulario se llena normalmente
+
+═══════════════════════════════════════════════════════════════
+
+🎯 CÓMO FUNCIONA:
+
+Cuando uses la extensión:
+
+1. [1-2 seg] Delay inicial
+2. [0.5 seg] Detecta y cierra popup de Freelancer
+3. [25-40 seg] Escribe propuesta carácter por carácter
+4. ✅ Formulario completado
+
+Total: ~30-45 segundos (normal y deseado)
+
+═══════════════════════════════════════════════════════════════
+
+💡 NOTA IMPORTANTE:
+
+El popup "Write your bid with AI" es de Freelancer, no tuyo.
+
+Freelancer ofrece:
+  • Su propia herramienta de IA
+  • Solo para miembros Plus y superiores
+  • Según ellos: +15% de chance de ganar
+
+Nuestra extensión:
+  • Usa DeepSeek AI (más potente)
+  • Gratis (~$0.001 por propuesta)
+  • Personalizado con tu CV
+  • Más control y flexibilidad
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ RECORDATORIOS:
+
+✅ Siempre personaliza las propuestas
+✅ Usa máximo 5-10 veces al día
+✅ Lee proyectos antes de aplicar
+✅ Espera 30-60 seg después de abrir proyecto
+✅ NO envíes sin revisar
+
+═══════════════════════════════════════════════════════════════
+
+🔍 VERIFICAR QUE FUNCIONA:
+
+1. Ve a un proyecto en Freelancer
+2. Haz clic en "Place a Bid"
+3. Usa la extensión
+4. Deberías ver:
+   ✅ Popup se cierra solo (si aparece)
+   ✅ Texto escribiéndose carácter por carácter
+   ✅ Sin errores en consola
+   ✅ Formulario completado
+
+═══════════════════════════════════════════════════════════════
+
+🐛 SI AÚN DA ERROR:
+
+1. Verifica que tienes v1.0.3:
+   chrome://extensions/ → Ver versión
+
+2. Recarga la página de Freelancer (F5)
+
+3. Abre consola (F12) y busca:
+   "Cerrando popup de IA de Freelancer..."
+
+4. Si ves ese mensaje → Está funcionando
+
+5. Si no aparece:
+   • El popup puede tener formato diferente
+   • Reporta el issue con screenshot
+
+═══════════════════════════════════════════════════════════════
+
+📚 ARCHIVOS ACTUALIZADOS:
+
+• content.js (nueva función closeFreelancerAIPopup)
+• manifest.json (v1.0.3)
+• CHANGELOG.md (cambios documentados)
+• Este archivo (POPUP_FREELANCER_SOLUCIONADO.txt)
+
+═══════════════════════════════════════════════════════════════
+
+✅ ESTADO ACTUAL:
+
+Errores solucionados hasta ahora:
+  ✅ "Could not establish connection" (v1.0.1)
+  ✅ "Failed to execute querySelector" (v1.0.1)
+  ✅ Sistema anti-detección implementado (v1.0.2)
+  ✅ Popup de Freelancer manejado (v1.0.3)
+  ✅ Error de null properties (v1.0.3)
+
+La extensión está estable y lista para usar.
+
+═══════════════════════════════════════════════════════════════
+
+💬 FEEDBACK:
+
+Si encuentras más errores o popups que bloquean:
+
+1. Presiona F12 en Chrome
+2. Ve a pestaña Console
+3. Captura los errores
+4. Reporta con screenshot del popup
+
+Así podemos seguir mejorando la extensión.
+
+═══════════════════════════════════════════════════════════════
+
+Freelancer Auto Apply v1.0.3
+Popup de IA manejado automáticamente
+Noviembre 2024
+
+═══════════════════════════════════════════════════════════════

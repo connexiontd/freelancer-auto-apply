@@ -1,0 +1,247 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║          📖 GUÍA RÁPIDA - v2.1.0                             ║
+║        Freelancer Auto Apply Pro                              ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+🚀 INICIO RÁPIDO (2 minutos)
+═══════════════════════════════════════════════════════════════
+
+1. Instala la extensión en Chrome
+2. Abre el popup (clic en ícono ⚡)
+3. Configura:
+   • API Key de DeepSeek
+   • Tu CV/Perfil
+   • Tarifa por hora
+   • Idioma: English (default)
+   • Proposal Style: Standard Freelancer (default)
+4. Clic en "Save Configuration"
+5. Ve a un proyecto en Freelancer.com
+6. Clic en "Place a Bid"
+7. Clic en "Apply Now" en la extensión
+8. ¡Listo! Revisa y envía
+
+═══════════════════════════════════════════════════════════════
+🎨 PRESETS - Selección Rápida
+═══════════════════════════════════════════════════════════════
+
+Standard Freelancer ✓ DEFAULT
+  → Usa esto para el 80% de proyectos
+  → 180-220 palabras, profesional
+
+Short & Direct
+  → Proyectos pequeños/rápidos
+  → 100-130 palabras, directo
+
+Premium Detailed
+  → Proyectos grandes/complejos
+  → 280-350 palabras, detallado
+
+Creative & Personal
+  → Proyectos creativos/diseño
+  → 200 palabras, amigable
+
+Custom Settings ↓
+  → Control total
+  → Aparecen opciones avanzadas
+
+═══════════════════════════════════════════════════════════════
+🌐 IDIOMA - Garantizado
+═══════════════════════════════════════════════════════════════
+
+English ✓ DEFAULT
+  → Todo en inglés, 100% garantizado
+
+Español
+  → Todo en español, 100% garantizado
+
+Auto-detect
+  → Detecta idioma del proyecto y replica
+
+VERIFICACIÓN:
+  F12 → Console → Busca: "🌐 Idioma seleccionado: X"
+
+═══════════════════════════════════════════════════════════════
+⚙️ CONFIGURACIÓN PERSONALIZADA
+═══════════════════════════════════════════════════════════════
+
+Si seleccionas "Custom Settings ↓":
+
+LENGTH (Longitud)
+  ○ Short    → 100-130 palabras
+  ● Medium   → 180-220 palabras ✓
+  ○ Long     → 280-350 palabras
+
+TONE (Tono)
+  ● Professional → Formal/ejecutivo ✓
+  ○ Friendly     → Cálido/personal
+  ○ Direct       → Al grano/breve
+
+FOCUS (Enfoque - múltiples)
+  ☐ Technical → Tecnologías/código
+  ☑ Results   → Métricas/ROI ✓
+  ☐ Creative  → Innovación/diseño
+
+EXTRAS (Adicionales)
+  ☐ Include questions      → 2-3 preguntas
+  ☐ Include timeline       → Fases/tiempos
+  ☑ Portfolio reference    → Trabajos previos ✓
+  ☐ Certifications         → Títulos/certs
+
+═══════════════════════════════════════════════════════════════
+💡 RECOMENDACIONES POR TIPO DE PROYECTO
+═══════════════════════════════════════════════════════════════
+
+Proyecto < $200
+  → Short & Direct
+
+Proyecto $200-$1000
+  → Standard Freelancer
+
+Proyecto > $1000
+  → Premium Detailed
+
+Proyecto Creativo
+  → Creative & Personal
+
+Tu Nicho Específico
+  → Custom Settings
+
+═══════════════════════════════════════════════════════════════
+🔧 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ Idioma incorrecto
+   1. F12 → Console
+   2. Busca: "🌐 Idioma seleccionado"
+   3. Verifica que esté correcto
+   4. Si no, recarga extensión
+
+❌ Preset no funciona
+   1. F12 → Console
+   2. Busca: "🎨 Preset seleccionado"
+   3. Verifica configuración guardada
+   4. Guarda de nuevo
+
+❌ Campos no se llenan
+   1. Espera 30-60 seg después de abrir proyecto
+   2. Asegúrate estar en formulario de bid
+   3. Popup de Freelancer se cierra automático
+   4. Recarga página si es necesario
+
+❌ Error de API
+   1. Verifica API Key es correcta
+   2. Verifica tienes créditos en DeepSeek
+   3. Intenta de nuevo en 1 minuto
+
+═══════════════════════════════════════════════════════════════
+✅ MEJORES PRÁCTICAS
+═══════════════════════════════════════════════════════════════
+
+1. SIEMPRE revisa la propuesta antes de enviar
+2. Personaliza manualmente si es necesario
+3. Usa máximo 10-15 aplicaciones por día
+4. Lee el proyecto completo antes de aplicar
+5. Ajusta tu bid según el proyecto real
+6. No confíes 100% en la automatización
+7. Usa diferentes presets según el proyecto
+8. Mantén tu CV actualizado
+9. Experimenta con custom settings
+10. Monitorea tu tasa de éxito
+
+═══════════════════════════════════════════════════════════════
+⚠️ ADVERTENCIAS IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+• NO uses en exceso (máx 10-15/día)
+• NO envíes sin revisar
+• NO apliques a proyectos irrelevantes
+• NO uses propuestas idénticas
+• SÍ personaliza cuando sea necesario
+• SÍ lee los proyectos primero
+• SÍ ajusta según feedback
+• SÍ respeta términos de Freelancer
+
+═══════════════════════════════════════════════════════════════
+📊 CONFIGURACIÓN ÓPTIMA INICIAL
+═══════════════════════════════════════════════════════════════
+
+Para empezar (primeras 10 aplicaciones):
+
+API Key:           ✓ Tu key de DeepSeek
+CV:                ✓ Tu CV completo
+Hourly Rate:       ✓ Tu tarifa real
+Language:          English
+Proposal Style:    Standard Freelancer
+
+Después experimenta con otras opciones.
+
+═══════════════════════════════════════════════════════════════
+🎯 ATAJOS DE TECLADO
+═══════════════════════════════════════════════════════════════
+
+F12                → Abrir consola (debugging)
+Ctrl+R             → Recargar página
+Ctrl+Shift+R       → Recargar sin caché
+Alt+←              → Volver atrás
+
+═══════════════════════════════════════════════════════════════
+📈 MÉTRICAS A MONITOREAR
+═══════════════════════════════════════════════════════════════
+
+Lleva registro de:
+  • Aplicaciones enviadas
+  • Respuestas recibidas
+  • Proyectos ganados
+  • Tasa de conversión
+  • Presets que mejor funcionan
+  • Tipos de proyectos con más éxito
+
+Ajusta tu estrategia según los datos.
+
+═══════════════════════════════════════════════════════════════
+🔄 ACTUALIZACIÓN
+═══════════════════════════════════════════════════════════════
+
+Para actualizar a v2.1.0:
+
+1. chrome://extensions/
+2. Busca la extensión
+3. Clic en ↻ (reload)
+4. Verifica versión: 2.1.0
+
+═══════════════════════════════════════════════════════════════
+📞 SOPORTE
+═══════════════════════════════════════════════════════════════
+
+Si tienes problemas:
+  1. Lee VERSION_2.1_NUEVAS_FUNCIONES.txt
+  2. Lee ANTES_Y_DESPUES.txt
+  3. Revisa la consola (F12)
+  4. Recarga la extensión
+  5. Recarga la página de Freelancer
+
+═══════════════════════════════════════════════════════════════
+✨ VERSIÓN ACTUAL
+═══════════════════════════════════════════════════════════════
+
+v2.1.0 - Noviembre 2024
+
+Características:
+  ✓ Sistema de presets (4 opciones)
+  ✓ Personalización completa (custom)
+  ✓ Idioma super forzado (100% garantizado)
+  ✓ Diseño ejecutivo gris oscuro
+  ✓ Propuestas optimizadas Freelancer.com
+  ✓ Logging de debug
+  ✓ Anti-detección integrado
+
+═══════════════════════════════════════════════════════════════
+
+Freelancer Auto Apply Pro v2.1.0
+Herramienta Profesional para Freelancers Serios
+Noviembre 2024
+
+═══════════════════════════════════════════════════════════════
